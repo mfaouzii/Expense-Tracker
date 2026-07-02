@@ -1,7 +1,5 @@
 package com.example;
 
-import java.time.LocalDate;
-
 public class Expense {
     private int id;
     private double amount;
